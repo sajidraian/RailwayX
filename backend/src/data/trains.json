@@ -1,0 +1,30 @@
+
+[
+  {
+    "id": "train-001",
+    "name": "Subarna Express",
+    "number": "701",
+    "type": "Intercity",
+    "source": "Dhaka",
+    "destination": "Chattogram",
+    "status": "ACTIVE"
+  },
+  {
+    "id": "train-002",
+    "name": "Sundarban Express",
+    "number": "726",
+    "type": "Intercity",
+    "source": "Dhaka",
+    "destination": "Khulna",
+    "status": "ACTIVE"
+  },
+  {
+    "id": "train-003",
+    "name": "Ekota Express",
+    "number": "705",
+    "type": "Intercity",
+    "source": "Dhaka",
+    "destination": "Dinajpur",
+    "status": "ACTIVE"
+  }
+]
