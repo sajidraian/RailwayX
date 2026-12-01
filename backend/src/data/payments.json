@@ -1,0 +1,36 @@
+
+[
+  {
+    "id": "payment-001",
+    "bookingId": "booking-001",
+    "userId": "user-001",
+    "amount": 550,
+    "currency": "BDT",
+    "method": "BKASH",
+    "transactionId": "TXN-DEMO-001",
+    "status": "SUCCESS",
+    "createdAt": "2026-12-01T09:30:00.000Z"
+  },
+  {
+    "id": "payment-002",
+    "bookingId": "booking-002",
+    "userId": "user-002",
+    "amount": 750,
+    "currency": "BDT",
+    "method": "CARD",
+    "transactionId": "TXN-DEMO-002",
+    "status": "PENDING",
+    "createdAt": "2026-12-01T10:15:00.000Z"
+  },
+  {
+    "id": "payment-003",
+    "bookingId": "booking-003",
+    "userId": "user-003",
+    "amount": 420,
+    "currency": "BDT",
+    "method": "NAGAD",
+    "transactionId": "TXN-DEMO-003",
+    "status": "FAILED",
+    "createdAt": "2026-12-01T11:00:00.000Z"
+  }
+]
